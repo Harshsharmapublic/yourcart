@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> YourCart | Discover Better Shopping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement-bar">Fast delivery across India. Free shipping above Rs. 499.</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Your<span>Cart</span></a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">Menu</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="#products">Products</a>
+        <a href="#deals">Deals</a>
+        <a href="#collections">Collections</a>
+        <a href="login.html" class="nav-cta">Sign In</a>
+      </nav>
+      <div class="search-wrap">
+        <input type="text" placeholder="Search products" />
+        <button type="button">Search</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow hero-glow-left"></div>
+      <div class="hero-glow hero-glow-right"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Modern Marketplace</p>
+          <h1>Designer picks for your everyday life.</h1>
+          <p>Explore curated tech, home, and lifestyle collections with faster checkout, better offers, and a cleaner shopping experience.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Shop Collection</a>
+            <a href="#deals" class="btn btn-ghost">View Offers</a>
+          </div>
+        </div>
+        <div class="hero-slider">
+          <div id="heroTrack" class="hero-track">
+            <article class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&q=80');">
+              <div class="slide-content">
+                <p>Fresh Drop</p>
+                <h2>Streetwear Essentials</h2>
+              </div>
+            </article>
+            <article class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=80');">
+              <div class="slide-content">
+                <p>Top Rated</p>
+                <h2>Creator Tech Studio</h2>
+              </div>
+            </article>
+            <article class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80');">
+              <div class="slide-content">
+                <p>Home Mood</p>
+                <h2>Comfort Living Edit</h2>
+              </div>
+            </article>
+          </div>
+          <div class="hero-controls">
+            <button type="button" id="prevSlide" aria-label="Previous slide">Prev</button>
+            <div class="hero-dots">
+              <button class="hero-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+              <button class="hero-dot" data-slide="1" aria-label="Go to slide 2"></button>
+              <button class="hero-dot" data-slide="2" aria-label="Go to slide 3"></button>
+            </div>
+            <button type="button" id="nextSlide" aria-label="Next slide">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by category</h2>
+          <a href="#">View all</a>
+        </div>
+        <div class="category-grid">
+          <article class="category-card">
+            <img src="https://imgs.search.brave.com/j7vjs3ig-mrkjGZU4W0RUuWgzSG8QW1UP2NeKpZ1LX4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzEv/MTE1LzcyMC9zbWFs/bC9hc3NvcnRlZC1i/bGFjay10ZWNoLWFj/Y2Vzc29yaWVzLWFy/cmFuZ2VkLW9uLWEt/cGluay1iYWNrZ3Jv/dW5kLWZsYXRsYXkt/b2YtaGVhZHBob25l/cy1zbWFydHBob25l/cy1jaGFyZ2Vycy1h/bmQtY2FibGVzLXBo/b3RvLmpwZWc" alt="Tech accessories" />
+            <div>
+              <h3>Tech Accessories</h3>
+              <p>Keyboards, audio, and desk gear.</p>
+            </div>
+          </article>
+          <article class="category-card">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=700&q=80" alt="Fashion essentials" />
+            <div>
+              <h3>Fashion Essentials</h3>
+              <p>Sharp fits for daily rotation.</p>
+            </div>
+          </article>
+          <article class="category-card">
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=80" alt="Home living" />
+            <div>
+              <h3>Home Living</h3>
+              <p>Pieces that make spaces calmer.</p>
+            </div>
+          </article>
+          <article class="category-card">
+            <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?w=700&q=80" alt="Fitness and wellness" />
+            <div>
+              <h3>Fitness and Wellness</h3>
+              <p>Movement-first essentials.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="deals" class="section section-highlight">
+      <div class="container deal-layout">
+        <div>
+          <p class="eyebrow">Deal Spotlight</p>
+          <h2>Weekend flash sale up to 60% off.</h2>
+          <p>Limited time pricing on electronics, grooming, and home upgrades. Add items now before this offer closes tonight.</p>
+          <a href="#products" class="btn btn-primary">Grab Deals</a>
+        </div>
+        <div class="deal-cards">
+          <article>
+            <p>Noise Cancelling Headphones</p>
+            <strong>Rs. 7,999</strong>
+            <span>was Rs. 14,999</span>
+          </article>
+          <article>
+            <p>Smart Air Purifier</p>
+            <strong>Rs. 9,499</strong>
+            <span>was Rs. 15,999</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Best sellers</h2>
+          <a href="#">Browse all products</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=700&q=80" alt="Wireless earbuds" />
+            <h3>WavePods Pro 2</h3>
+            <p>Adaptive ANC with immersive audio.</p>
+            <div class="price-row"><strong>Rs. 5,499</strong><span>4.8</span></div>
+            <button class="add-cart" type="button">Add to cart</button>
+          </article>
+          <article class="product-card">
+            <img src="https://fcracer.com/wp-content/uploads/2022/08/GFXS8814-JPEG-blog-1.jpg" alt="Laptop" />
+            <h3>Macbook Air M2 </h3>
+            <p>Lightweight performance for creators.</p>
+            <div class="price-row"><strong>Rs. 69,999</strong><span>4.7</span></div>
+            <button class="add-cart" type="button">Add to cart</button>
+          </article>
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=700&q=80" alt="Chair" />
+            <h3>Ergo Flex Chair</h3>
+            <p>Comfort-first posture support.</p>
+            <div class="price-row"><strong>Rs. 11,499</strong><span>4.6</span></div>
+            <button class="add-cart" type="button">Add to cart</button>
+          </article>
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1549187774-b4e9b0445b41?w=700&q=80" alt="Watch" />
+            <h3>Pulse Smartwatch X</h3>
+            <p>Health tracking with vivid display.</p>
+            <div class="price-row"><strong>Rs. 8,999</strong><span>4.5</span></div>
+            <button class="add-cart" type="button">Add to cart</button>
+          </article>
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=700&q=80" alt="Lamp" />
+            <h3>Glowline Desk Lamp</h3>
+            <p>Soft lighting for focused work.</p>
+            <div class="price-row"><strong>Rs. 2,499</strong><span>4.6</span></div>
+            <button class="add-cart" type="button">Add to cart</button>
+          </article>
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=700&q=80" alt="Coffee kit" />
+            <h3>Barista Starter Kit</h3>
+            <p>Craft coffee at home with ease.</p>
+            <div class="price-row"><strong>Rs. 3,799</strong><span>4.7</span></div>
+            <button class="add-cart" type="button">Add to cart</button>
+          </article>
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=700&q=80" alt="Shoes" />
+            <h3>Runflow Sprint</h3>
+            <p>Daily trainer with balanced cushion.</p>
+            <div class="price-row"><strong>Rs. 4,999</strong><span>4.4</span></div>
+            <button class="add-cart" type="button">Add to cart</button>
+          </article>
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=700&q=80" alt="Bag" />
+            <h3>Transit Weekender</h3>
+            <p>Smart carry with organized storage.</p>
+            <div class="price-row"><strong>Rs. 2,999</strong><span>4.5</span></div>
+            <button class="add-cart" type="button">Add to cart</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust-strip">
+      <div class="container trust-grid">
+        <article><h3>Secure checkout</h3><p>Trusted payments with encrypted flow.</p></article>
+        <article><h3>Easy returns</h3><p>Hassle-free 7 day replacement on most items.</p></article>
+        <article><h3>Priority support</h3><p>Fast help from our customer care team.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand">Your<span>Cart</span></a>
+        <p>Design-forward shopping for modern lifestyles.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Returns</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+    <p class="copyright">Copyright 2026 YourCart. All rights reserved.</p>
+  </footer>
+
+  <div id="cartToast" class="cart-toast">Item added to cart.</div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+
+    menuToggle.addEventListener('click', () => {
+      mainNav.classList.toggle('open');
+    });
+
+    const heroTrack = document.getElementById('heroTrack');
+    const dots = [...document.querySelectorAll('.hero-dot')];
+    const nextSlideBtn = document.getElementById('nextSlide');
+    const prevSlideBtn = document.getElementById('prevSlide');
+
+    let currentSlide = 0;
+    const slideCount = dots.length;
+
+    function setSlide(index) {
+      currentSlide = (index + slideCount) % slideCount;
+      heroTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('active', i === currentSlide);
+      });
+    }
+
+    nextSlideBtn.addEventListener('click', () => setSlide(currentSlide + 1));
+    prevSlideBtn.addEventListener('click', () => setSlide(currentSlide - 1));
+
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => setSlide(Number(dot.dataset.slide)));
+    });
+
+    setInterval(() => setSlide(currentSlide + 1), 5000);
+
+    const cartToast = document.getElementById('cartToast');
+    const addButtons = document.querySelectorAll('.add-cart');
+
+    addButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        cartToast.classList.add('show');
+        setTimeout(() => cartToast.classList.remove('show'), 1800);
+      });
+    });
+  </script>
+</body>
+</html>

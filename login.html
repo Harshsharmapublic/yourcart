@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AstraCart | Sign In</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <main class="auth-wrapper">
+    <section class="auth-visual">
+      <a href="index.html" class="brand">Astra<span>Cart</span></a>
+      <p class="eyebrow">Welcome back</p>
+      <h1>Sign in and continue your designer shopping journey.</h1>
+      <p>Get instant access to saved addresses, order tracking, and your personalized recommendations.</p>
+    </section>
+
+    <section class="auth-card-wrap">
+      <div class="auth-card">
+        <h2>Sign in</h2>
+        <p class="auth-sub">Use your email or mobile number</p>
+
+        <form id="loginForm" novalidate>
+          <label for="email">Email or mobile</label>
+          <input id="email" type="text" placeholder="you@example.com" />
+
+          <div id="passwordWrap" class="hidden">
+            <div class="label-row">
+              <label for="password">Password</label>
+              <a href="#">Forgot password?</a>
+            </div>
+            <div class="password-field">
+              <input id="password" type="password" placeholder="Enter password" />
+              <button id="togglePassword" type="button">Show</button>
+            </div>
+          </div>
+
+          <div id="errorBox" class="form-alert error hidden"></div>
+          <div id="successBox" class="form-alert success hidden">Success. Redirecting...</div>
+
+          <button id="submitBtn" type="submit" class="btn btn-primary auth-submit">Continue</button>
+        </form>
+
+        <p class="auth-terms">By continuing, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
+        <a href="#" class="btn btn-ghost auth-create">Create new account</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const loginForm = document.getElementById('loginForm');
+    const emailInput = document.getElementById('email');
+    const passwordInput = document.getElementById('password');
+    const passwordWrap = document.getElementById('passwordWrap');
+    const togglePassword = document.getElementById('togglePassword');
+    const submitBtn = document.getElementById('submitBtn');
+    const errorBox = document.getElementById('errorBox');
+    const successBox = document.getElementById('successBox');
+
+    let emailStepDone = false;
+
+    function showError(message) {
+      errorBox.textContent = message;
+      errorBox.classList.remove('hidden');
+    }
+
+    togglePassword.addEventListener('click', () => {
+      const isPassword = passwordInput.type === 'password';
+      passwordInput.type = isPassword ? 'text' : 'password';
+      togglePassword.textContent = isPassword ? 'Hide' : 'Show';
+    });
+
+    loginForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      errorBox.classList.add('hidden');
+
+      const emailValue = emailInput.value.trim();
+
+      if (!emailStepDone) {
+        if (!emailValue) {
+          showError('Please enter your email or mobile number.');
+          return;
+        }
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const phonePattern = /^[0-9]{10}$/;
+
+        if (!emailPattern.test(emailValue) && !phonePattern.test(emailValue)) {
+          showError('Enter a valid email or 10 digit mobile number.');
+          return;
+        }
+
+        emailStepDone = true;
+        emailInput.readOnly = true;
+        emailInput.classList.add('readonly');
+        passwordWrap.classList.remove('hidden');
+        submitBtn.textContent = 'Sign in';
+        passwordInput.focus();
+        return;
+      }
+
+      if (!passwordInput.value.trim()) {
+        showError('Please enter your password.');
+        return;
+      }
+
+      successBox.classList.remove('hidden');
+      loginForm.classList.add('form-done');
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 1400);
+    });
+  </script>
+</body>
+</html>
